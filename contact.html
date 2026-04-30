@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Contact Me</title>
+        <style>
+            body {
+                font-family: Arial;
+                text-align: center;
+                margin: 80px;
+                background-color: #1a1a2e;
+                color: white;
+            }
+            h1 { color: #e94560; font-size: 40px;}
+            input, textarea {
+                font-size: 16px;
+                background-color: #16213e;
+                padding: 12px;
+                margin: 10px;
+                border-radius: 8px;
+                border: none;
+                width: 400px;
+                color: white;
+            }
+            button {
+                padding: 12px 30px;
+                background-color: #e94560;
+                color: white;
+                border: none;
+                border-radius: 8px;
+                font-size: 18px;
+                cursor: pointer;
+            }
+            a {
+                display: inline-block;
+                margin: 20px 10px;
+                padding: 12px 30px;
+                background-color: #e94560;
+                color: white;
+                text-decoration: none;
+                font-size: 18px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Contact Me</h1>
+        <p>Send me a message!</p>
+        <br>
+        <input id="nameInput" type="text" placeholder="Your Name"><br>
+        <input id="emaliInput" type="text" placeholder="Your Email"><br>
+        <textarea id="msgInput" rows="5" placeholder="Your Message"></textarea><br>
+        <button onclick="sendMsg()">Send Message</button>
+        <p id="result"></p>
+        <br>
+        <a href="home.html">Back to Home</a>
+        <script>
+            function sendMsg() {
+                var name = document.getElementById("nameInput").value;
+                if (name === "") {
+                    document.getElementById("result").innerHTML = "Please enter your name";
+                    document.getElementbyId("result").style.color = "red";
+                } else {
+                    document.getElementById("result").innerHTML = "Thanks" + name + "! Message send";
+                    document.getElementById("result").style.color = "lightgreen";
+                }
+            }
+        </script>
+        </body>
+</html>
